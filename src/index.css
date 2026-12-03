@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #2447e8;
+  --color-accent-dark: #7b96ff;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { @apply bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans text-[17px] leading-relaxed; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
